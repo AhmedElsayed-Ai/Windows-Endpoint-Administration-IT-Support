@@ -111,3 +111,9 @@ Windows endpoint and domain administration, user/computer policy interpretation,
 ## Scope and limitations
 
 The two original archives are academic report exports, not production incident records. Raw account identifiers, policy dumps and firewall rules are deliberately excluded. No live environment was available to perform new remediation or validation. The disabled DC firewall, broad inherited access, incomplete deployment evidence and unverified restore operation are explicitly documented rather than reported as resolved.
+
+## Languages, tools and evidence status
+
+**Languages and file formats:** PowerShell, CSV, SVG, Markdown.
+
+18 original DC/workstation report exports are inventoried with selected observations and a reconstructed topology. The read-only PowerShell helper was assembled after the lab, not live tested. Actual support tickets, firewall remediation and restore completion are not evidenced.
