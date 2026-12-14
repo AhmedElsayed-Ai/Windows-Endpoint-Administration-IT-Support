@@ -45,6 +45,8 @@ The newly reviewed May screenshots show the enabled Marketing Lockdown GPO, its 
 
 ![Original endpoint Restrictions dialog — cropped](screenshots/01-control-panel-restriction.png)
 
+[Policy configuration screenshot](screenshots/02-policy-setting.png) · [OU linkage screenshot](screenshots/03-policy-ou-link.png)
+
 [Full GPO evidence chain and support methodology](docs/group-policy-validation.md) · [Structured validation matrix](evidence/group-policy-validation.csv)
 
 This validates one observed restriction, not every Group Policy setting or a resolved professional support incident.
@@ -126,4 +128,4 @@ The two original archives are academic report exports, not production incident r
 
 **Languages and file formats:** PowerShell, CSV, SVG, Markdown.
 
-18 original DC/workstation report exports are inventoried with selected observations, a reconstructed topology and an original cropped interactive restriction screenshot. Five additional source screenshots are described in the GPO validation case study. The read-only PowerShell helper was assembled after the lab, not live tested. Actual support tickets, firewall remediation and restore completion are not evidenced.
+18 original DC/workstation report exports are inventoried with selected observations, a reconstructed topology and three original cropped screenshots covering the GPO setting, OU link and interactive restriction. Three additional source screenshots are described in the GPO validation case study. The read-only PowerShell helper was assembled after the lab, not live tested. Actual support tickets, firewall remediation and restore completion are not evidenced.
