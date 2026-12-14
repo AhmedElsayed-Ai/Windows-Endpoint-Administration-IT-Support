@@ -21,7 +21,15 @@ Apply a targeted user restriction to the Marketing organizational unit (OU), the
 
 ![Original Windows Restrictions dialog, cropped and palette optimized](../screenshots/01-control-panel-restriction.png)
 
-The original supplied capture was cropped to the dialog and converted to an optimized PNG without changing its text. The dialog is generic; by itself it does not identify the specific GPO. The separate policy editor, OU link and RSoP evidence support the attribution. The other five full captures were reviewed locally and are described above; they are not yet public attachments.
+The original supplied capture was cropped to the dialog and converted to an optimized PNG without changing its text. The dialog is generic; by itself it does not identify the specific GPO. The separate policy editor, OU link and RSoP evidence support the attribution. Two additional original captures are published below, cropped and palette optimized. The other three full captures were reviewed locally and are described above; they are not public attachments.
+
+### Policy configuration
+
+![Original policy editor — Control Panel restriction enabled](../screenshots/02-policy-setting.png)
+
+### OU linkage
+
+![Original policy linkage — Marketing link enabled](../screenshots/03-policy-ou-link.png)
 
 ## Support methodology
 
