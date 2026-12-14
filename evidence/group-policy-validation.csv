@@ -1,0 +1,8 @@
+id,layer,observation,status
+GPO-01,Directory,Marketing Lockdown GPO enabled,Observed
+GPO-02,Scope,Marketing OU link enabled; not enforced,Observed
+GPO-03,Directory,User security group and workstation in Marketing OU,Observed
+GPO-04,Configuration,Prohibit access to Control Panel and PC settings enabled,Observed
+GPO-05,Resultant policy,Marketing Lockdown and NoControlPanel applied,Observed
+GPO-06,Endpoint,Restrictions dialog displayed,Observed
+GPO-07,Evidence collection,Workstation report files visible,Observed
