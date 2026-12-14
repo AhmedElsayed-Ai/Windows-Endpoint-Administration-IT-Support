@@ -1,0 +1,11 @@
+component,observation,value,scope
+DC01,firewall profiles enabled,0 of 3,profile export
+DC01,DHCP pool,172.16.0.100-172.16.0.200,configured scope
+DC01,DHCP lease days,8,configured scope
+DC01,WDS boot images enabled,1,inventory
+DC01,WDS install images enabled,1,inventory
+WKSTN01,firewall rules listed,625,rule export
+WKSTN01,firewall rules enabled,370,rule export
+WKSTN01,restore points listed,1,inventory
+WKSTN01,EFS encrypted files listed,1,folder listing
+WKSTN01,automatic folder encryption,False,folder listing
