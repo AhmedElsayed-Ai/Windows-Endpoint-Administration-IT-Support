@@ -37,7 +37,17 @@ On May 28, the workstation RSoP identifies a member workstation in the Marketing
 | User | Marketing Lockdown applied |
 | Administrative template | NoControlPanel registry policy enabled |
 
-The captured user belongs to local Administrators as well as domain groups. This matters when evaluating least privilege and effective access. RSoP demonstrates policy application, not an independent interactive test of every restriction.
+The captured user belongs to local Administrators as well as domain groups. This matters when evaluating least privilege and effective access.
+
+### Configuration-to-endpoint validation
+
+The newly reviewed May screenshots show the enabled Marketing Lockdown GPO, its link to Marketing, the directory objects and the enabled Control Panel restriction. The workstation RSoP records Marketing Lockdown and NoControlPanel; a separate interactive screenshot shows the Windows Restrictions dialog. Together these support the intended user restriction. The dialog alone does not identify the responsible GPO.
+
+![Original endpoint Restrictions dialog — cropped](screenshots/01-control-panel-restriction.png)
+
+[Full GPO evidence chain and support methodology](docs/group-policy-validation.md) · [Structured validation matrix](evidence/group-policy-validation.csv)
+
+This validates one observed restriction, not every Group Policy setting or a resolved professional support incident.
 
 ## Phase 2 — Network configuration and deployment
 
@@ -116,4 +126,4 @@ The two original archives are academic report exports, not production incident r
 
 **Languages and file formats:** PowerShell, CSV, SVG, Markdown.
 
-18 original DC/workstation report exports are inventoried with selected observations and a reconstructed topology. The read-only PowerShell helper was assembled after the lab, not live tested. Actual support tickets, firewall remediation and restore completion are not evidenced.
+18 original DC/workstation report exports are inventoried with selected observations, a reconstructed topology and an original cropped interactive restriction screenshot. Five additional source screenshots are described in the GPO validation case study. The read-only PowerShell helper was assembled after the lab, not live tested. Actual support tickets, firewall remediation and restore completion are not evidenced.
