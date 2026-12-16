@@ -115,6 +115,10 @@ The following scenarios are grounded in the observed configuration. The investig
 
 An AI-assisted, read-only PowerShell helper that separates DNS resolution from TCP connection checks for one authorized service. Added after the academic lab; Windows runtime validation is pending. It does not alter the original lab evidence.
 
+## Read-only IT support toolkit
+
+[Browse the toolkit and usage guide](docs/it-support-toolkit.md) — three PowerShell helpers for DNS/TCP connectivity, disk capacity, and Windows service status. These AI-assisted utilities were prepared after the lab; Windows runtime validation is pending.
+
 ## Evidence and reproducibility
 
 - [Original evidence inventory](docs/evidence-inventory.md) — all 18 source reports reviewed.
