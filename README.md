@@ -109,6 +109,12 @@ The following scenarios are grounded in the observed configuration. The investig
 
 [Full troubleshooting runbook](docs/troubleshooting-runbook.md) — detailed diagnosis, acceptance criteria and evidence limits for seven support scenarios.
 
+## Practical IT support utility — DNS and TCP troubleshooting
+
+[Service connectivity diagnostic script](scripts/Test-ServiceConnectivity.ps1) · [Usage and troubleshooting guide](docs/dns-tcp-troubleshooting.md)
+
+An AI-assisted, read-only PowerShell helper that separates DNS resolution from TCP connection checks for one authorized service. Added after the academic lab; Windows runtime validation is pending. It does not alter the original lab evidence.
+
 ## Evidence and reproducibility
 
 - [Original evidence inventory](docs/evidence-inventory.md) — all 18 source reports reviewed.
