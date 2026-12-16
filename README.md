@@ -119,6 +119,10 @@ An AI-assisted, read-only PowerShell helper that separates DNS resolution from T
 
 [Browse the toolkit and usage guide](docs/it-support-toolkit.md) — three PowerShell helpers for DNS/TCP connectivity, disk capacity, and Windows service status. These AI-assisted utilities were prepared after the lab; Windows runtime validation is pending.
 
+## Daily IT troubleshooting tips
+
+[Week 1 — five practical troubleshooting lessons and checklist](docs/daily-it-troubleshooting-tips.md)
+
 ## Evidence and reproducibility
 
 - [Original evidence inventory](docs/evidence-inventory.md) — all 18 source reports reviewed.
