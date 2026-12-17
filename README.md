@@ -2,7 +2,7 @@
 
 **Ahmed Elsayed · triOS College · Academic lab · May 28–29, 2026**
 
-[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/)
+[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed.ca/)
 
 A Windows domain and workstation administration case study covering endpoint configuration, identity and policy, network services, file access, remote management, recovery preparation, security review and deployment readiness. It complements the later two-server infrastructure lab with a workstation-focused perspective relevant to IT Help Desk and Application Support.
 
